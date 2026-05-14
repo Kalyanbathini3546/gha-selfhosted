@@ -1,0 +1,10 @@
+name: gha-2-selfhosted
+on: 
+  push
+jobs:
+  kalyansecondjob:
+    runs-on: self-hosted
+
+    steps:
+      - name: message
+        run: echo "this is selfhosted in aws"
